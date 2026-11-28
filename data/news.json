@@ -1,4 +1,6 @@
 [
+  { "date": "2026-12", "text": "Thanks Samsung Research America for sponsoring our research on wearable AI!" },
+  { "date": "2026-11", "text": "Hao Zhou was invited to share his work at the Foundation Model Workshop at Samsung Research America." },
   { "date": "2026-10", "text": "Hao Zhou was invited to give a talk at Auburn University." },
   { "date": "2026-09", "text": "Human-Aware Intelligence Lab (HAI·L) is live!", "link": { "label": "Link", "url": "https://hzhou3.github.io/hai/" } },
   { "date": "2026-08", "text": "Happy to see our work featured in the Samsung Newsroom!", "link": { "label": "News", "url": "https://news.samsung.com/global/from-biosignals-to-health-insights-samsung-researchs-work-on-health-foundation-models" } },
