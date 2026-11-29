@@ -22,6 +22,6 @@ function renderNews(items) {
     const cat = t
       ? `<span class="news-cat news-${esc(n.type)}"><i class="fa-solid ${t.icon}" aria-hidden="true"></i>${esc(t.label)}</span>`
       : `<span class="news-cat"></span>`;
-    return `<li>${cat}<span class="news-date">${esc(n.date)}</span><span class="news-text">${text}</span></li>`;
+    return `<li><span class="news-date">${esc(n.date)}</span>${cat}<span class="news-text">${text}</span></li>`;
   }).join('');
 }
