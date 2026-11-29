@@ -288,6 +288,30 @@ a:hover, a:focus { color: var(--accent-h); }
   padding-top: 1px;
 }
 
+/* category: icon + label (type in data/news.json, map in js/news.js) */
+.news-cat {
+  flex-shrink: 0;
+  width: 104px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  padding-top: 2px;
+  color: var(--muted);
+}
+.news-cat i {
+  width: 16px;
+  text-align: center;
+  font-size: 13px;
+}
+.news-paper     { color: var(--utd-orange-dark); }
+.news-award     { color: #b8860b; }
+.news-outreach  { color: var(--utd-green); }
+.news-funds     { color: #2e7d32; }
+.news-press     { color: #455a64; }
+.news-milestone { color: var(--red); }
+
 /* ── Group ───────────────────────────────────────────────── */
 .group-grid {
   display: grid;
@@ -777,12 +801,24 @@ footer {
   }
 
   .news-date {
-    display: block;
+    display: inline-block;
     width: auto;
-    margin-bottom: 4px;
     font-size: 14px;
     line-height: 1.35;
   }
+
+  .news-text {
+    display: block;
+    margin-top: 4px;
+  }
+
+  .news-cat {
+    width: auto;
+    margin-right: 10px;
+    padding-top: 0;
+  }
+
+  .news-cat:empty { display: none; }
 
   #news .section-content {
     max-height: 360px;

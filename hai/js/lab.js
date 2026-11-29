@@ -63,18 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
   navSections.forEach(s => observer.observe(s));
 });
 
-// ── News (same schema as the personal site) ────────────────
-// Schema: { date, text, bold?, link?: {label, url} }
-function renderNews(items) {
-  const el = document.getElementById('news-list');
-  if (!el) return;
-  el.innerHTML = items.map(n => {
-    let text = esc(n.text);
-    if (n.bold) text = text.replace(esc(n.bold), `<strong>${esc(n.bold)}</strong>`);
-    if (n.link) text += ` <a href="${esc(n.link.url)}" target="_blank">${esc(n.link.label)}</a>`;
-    return `<li><span class="news-date">${esc(n.date)}</span><span>${text}</span></li>`;
-  }).join('');
-}
+// ── News ── rendered by ../js/news.js (shared with the personal site)
 
 // ── Welcome ────────────────────────────────────────────────
 // Schema: research.json { vision?, why?:[{title, role, icon?, text, tags?:[{icon, label}]}], cycle?:[fwd, back],

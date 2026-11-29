@@ -38,18 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
   navSections.forEach(s => observer.observe(s));
 });
 
-// ── News ───────────────────────────────────────────────────
-// Schema: { date, text, bold?, link?: {label, url} }
-function renderNews(items) {
-  const el = document.getElementById('news-list');
-  if (!el) return;
-  el.innerHTML = items.map(n => {
-    let text = esc(n.text);
-    if (n.bold) text = text.replace(esc(n.bold), `<strong>${esc(n.bold)}</strong>`);
-    if (n.link) text += ` <a href="${esc(n.link.url)}" target="_blank">${esc(n.link.label)}</a>`;
-    return `<li><span class="news-date">${esc(n.date)}</span><span>${text}</span></li>`;
-  }).join('');
-}
+// ── News ── rendered by js/news.js (shared with the lab page)
 
 // ── Group ──────────────────────────────────────────────────
 // Schema: { name, photo?, role?, year_start?, year_end?, website? }
