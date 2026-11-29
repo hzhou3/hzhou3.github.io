@@ -298,19 +298,13 @@ a:hover, a:focus { color: var(--accent-h); }
   font-size: 14px;
   font-weight: 600;
   padding-top: 2px;
-  color: var(--muted);
+  color: var(--utd-orange-dark);  /* one color for every category */
 }
 .news-cat i {
   width: 16px;
   text-align: center;
   font-size: 13px;
 }
-.news-paper     { color: #1f5fa8; }
-.news-award     { color: #a86400; }
-.news-outreach  { color: #6a3fa0; }
-.news-funding   { color: #2e7d32; }
-.news-press     { color: #546e7a; }
-.news-milestone { color: #c62828; }
 
 /* ── Group ───────────────────────────────────────────────── */
 .group-grid {
