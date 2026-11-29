@@ -6,7 +6,7 @@ const NEWS_TYPES = {
   paper:     { icon: 'fa-file-lines',          label: 'Paper' },
   award:     { icon: 'fa-trophy',              label: 'Award' },
   outreach:  { icon: 'fa-microphone',          label: 'Outreach' },
-  funds:     { icon: 'fa-hand-holding-dollar', label: 'Funds' },
+  funding:   { icon: 'fa-hand-holding-dollar', label: 'Funding' },
   press:     { icon: 'fa-newspaper',           label: 'Press' },
   milestone: { icon: 'fa-flag',                label: 'Milestone' },
 };

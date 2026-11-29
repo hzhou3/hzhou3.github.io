@@ -305,12 +305,12 @@ a:hover, a:focus { color: var(--accent-h); }
   text-align: center;
   font-size: 13px;
 }
-.news-paper     { color: var(--utd-orange-dark); }
-.news-award     { color: #b8860b; }
-.news-outreach  { color: var(--utd-green); }
-.news-funds     { color: #2e7d32; }
-.news-press     { color: #455a64; }
-.news-milestone { color: var(--red); }
+.news-paper     { color: #1f5fa8; }
+.news-award     { color: #a86400; }
+.news-outreach  { color: #6a3fa0; }
+.news-funding   { color: #2e7d32; }
+.news-press     { color: #546e7a; }
+.news-milestone { color: #c62828; }
 
 /* ── Group ───────────────────────────────────────────────── */
 .group-grid {
