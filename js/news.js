@@ -7,6 +7,7 @@ const NEWS_TYPES = {
   award:     { icon: 'fa-trophy',              label: 'Award' },
   outreach:  { icon: 'fa-microphone',          label: 'Outreach' },
   funding:   { icon: 'fa-hand-holding-dollar', label: 'Funding' },
+  service:   { icon: 'fa-handshake-angle',     label: 'Service' },
   press:     { icon: 'fa-newspaper',           label: 'Press' },
   milestone: { icon: 'fa-flag',                label: 'Milestone' },
 };

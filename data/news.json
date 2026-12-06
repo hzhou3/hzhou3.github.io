@@ -1,9 +1,10 @@
 [
   { "date": "2026-12", "type": "funding", "text": "Thanks Samsung Research America for sponsoring our research on wearable AI!" },
+  { "date": "2026-12", "type": "service", "text": "Hao Zhou was invited to serve as an Associate Editor for IMWUT/UbiComp." },
   { "date": "2026-11", "type": "outreach", "text": "Hao Zhou was invited to the ML4H Career Panel." },
   { "date": "2026-11", "type": "outreach", "text": "Hao Zhou was invited to share his work at the Foundation Model Workshop at Samsung Research America." },
   { "date": "2026-10", "type": "outreach", "text": "Hao Zhou was invited to give a talk at Auburn University." },
-  { "date": "2026-09", "type": "milestone", "text": "Human-Aware Intelligence Lab (HAI·L) is live!", "link": { "label": "Link", "url": "https://hzhou3.github.io/hai/" } },
+  { "date": "2026-09", "type": "milestone", "text": "Human-Aware Intelligence Lab is live!" },
   { "date": "2026-08", "type": "press", "text": "Happy to see our work featured in the Samsung Newsroom!", "link": { "label": "News", "url": "https://news.samsung.com/global/from-biosignals-to-health-insights-samsung-researchs-work-on-health-foundation-models" } },
   { "date": "2026-05", "type": "milestone", "text": "Hao Zhou will join UT Dallas CS as a tenure-track assistant professor in August 2026!" },
   { "date": "2026-05", "type": "milestone", "text": "Hao Zhou defended on May 4th, and now he is officially Dr. Zhou!" },
@@ -16,10 +17,10 @@
   { "date": "2025-11", "type": "outreach", "text": "Hao Zhou was invited to give a guest lecture for PSU EE 497 — wearable technology research." },
   { "date": "2025-10", "type": "paper", "text": "Wearable foundation model work (w/ Samsung) accepted to NeurIPS TS4H, submitted to ICLR 2026." },
   { "date": "2025-05", "type": "award", "text": "Hao Zhou's Thesis accepted to MobiSys'25 Rising Star." },
-  { "date": "2025-03", "type": "award", "text": "Hao Zhou is recipient of Penn State's Alumni Association Dissertation Award (only recipient from School of EECS).", "bold": "Alumni Association Dissertation Award", "link": { "label": "News", "url": "https://www.psu.edu/news/fox-graduate-school/story/forty-two-graduate-students-recognized-university-awards" } },
+  { "date": "2025-03", "type": "award", "text": "Hao Zhou is recipient of Penn State's Alumni Association Dissertation Award (only recipient from School of EECS).", "link": { "label": "News", "url": "https://www.psu.edu/news/fox-graduate-school/story/forty-two-graduate-students-recognized-university-awards" } },
   { "date": "2024-10", "type": "award", "text": "Hao Zhou received Student Travel Grant from MobiCom'24." },
   { "date": "2023-11", "type": "award", "text": "Hao Zhou received Penn State International Travel Grant." },
-  { "date": "2023-05", "type": "award", "text": "OmniRing won Best Paper Award for Edge IoT.", "bold": "Best Paper Award for Edge IoT" },
+  { "date": "2023-05", "type": "award", "text": "OmniRing won Best Paper Award for Edge IoT." },
   { "date": "2022-09", "type": "award", "text": "Hao Zhou received an Outstanding TA Award!" }
 ]
 

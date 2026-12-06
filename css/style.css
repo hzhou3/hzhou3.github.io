@@ -78,7 +78,17 @@ a:hover, a:focus { color: var(--accent-h); }
   color: var(--text);
   letter-spacing: 0.01em;
   white-space: nowrap;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
 }
+
+/* lab logo (images/hai-logo-nav.svg is the icon cropped to the letters) */
+/* img bottom = letter baseline, so baseline alignment lines HAI up with the text;
+   1em makes the HA letters about the text's capital height */
+.nav-name img { height: 1em; width: auto; display: block; }
+.nav-links a.nav-logo { display: inline-flex; align-items: center; padding: 4px 10px; }
+.nav-links a.nav-logo img { height: 18px; width: auto; display: block; }
 
 .nav-links {
   display: flex;
@@ -684,6 +694,9 @@ footer {
     border-radius: 999px;
     white-space: nowrap;
   }
+
+  .nav-links a.nav-logo { display: flex; padding: 6px 9px; }
+  .nav-links a.nav-logo img { height: 14px; }
 
   #bio {
     padding-top: 34px;
