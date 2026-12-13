@@ -1,19 +1,24 @@
 {
+  "editor": [
+    "ACM UbiComp/IMWUT, 2026–present"
+  ],
   "program_committee": [
     "MobiCom'24 S3 Workshop",
     "MobiCom'24 Artifact Evaluation",
     "MobiSys'24 Artifact Evaluation"
   ],
   "reviewer": [
-    "IMWUT/Ubicomp, 2022–2026",
-    "IEEE Transactions on Mobile Computing, 2024–2026",
-    "ACM Transactions on Sensor Networks, 2024",
-    "CHI, 2026",
-    "ICML, 2026",
-    "ICLR, 2024–2026",
-    "NeurIPS, 2026",
-    "AAAI, 2026",
-    "npj Nature Digital Medicine, 2026"
+    "ACM UbiComp/IMWUT, 2022–2027",
+    "IEEE Transactions on Mobile Computing, 2024–2027",
+    "npj Digital Medicine, 2026–2027",
+    "ACM CHI, 2026–2027",
+    "ICLR, 2024–2027",
+    "ICML, 2026–2027",
+    "NeurIPS, 2026–2027",
+    "TMLR, 2026–2027",
+    "AAAI, 2027",
+    "ACM Transactions on Computing for Healthcare, 2027",
+    "ACM Transactions on Sensor Networks, 2024"
   ],
   "volunteer": [
     "MobiCom 2024",

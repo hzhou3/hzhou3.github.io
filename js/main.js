@@ -127,6 +127,7 @@ function renderService(data) {
   const el = document.getElementById('service-content');
   if (!el) return;
   const labels = {
+    editor: 'Associate Editor',
     program_committee: 'Program Committee',
     reviewer: 'Reviewer',
     volunteer: 'Student Volunteer'
